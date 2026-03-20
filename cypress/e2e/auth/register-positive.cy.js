@@ -1,4 +1,4 @@
-describe('Register - Positive Scenarios', () => {
+describe('Patient registration - Positive Scenarios', () => {
 
   it('should register patient with valid data', () => {
 

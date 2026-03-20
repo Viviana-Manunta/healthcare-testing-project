@@ -1,4 +1,4 @@
-describe('Register - Negative Scenarios', () => {
+describe('Patient registration - Negative Scenarios', () => {
     afterEach(() => {
         cy.wait(500)
     })

@@ -1,4 +1,4 @@
-describe('Login - positive scenarios', () => {
+describe('Patient login test - positive scenarios', () => {
   it('should login with valid credentials', () => {
 
     cy.visit('/login')
